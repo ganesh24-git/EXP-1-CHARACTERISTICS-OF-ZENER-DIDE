@@ -18,6 +18,7 @@ Circuit diagram (forward and reverse bias)
 <img width="326" height="260" alt="image" src="https://github.com/user-attachments/assets/1c11ec1f-5e6b-4942-8689-784258b3c0ab" />
 
 Procedure / simulation reference
+<img width="1521" height="310" alt="image" src="https://github.com/user-attachments/assets/a9a83133-d1d3-4291-9ac8-ca592d5b2fbc" />
 
 Procedure
 Forward Bias
